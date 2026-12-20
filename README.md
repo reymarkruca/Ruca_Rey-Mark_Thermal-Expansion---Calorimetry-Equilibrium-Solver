@@ -1,1 +1,1 @@
-# Ruca_Rey-Mark_Thermal-Expansion---Calorimetry-Equilibrium-Solver
+# AI Usage Disclosure
